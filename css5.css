@@ -1,0 +1,46 @@
+
+#box1{
+    height: 200px;
+    width: 70%;
+    background-color: darkblue;
+    font-size: 15px;
+    color: yellow;
+}
+#box2{
+    height: 100px;
+    width: 10%;
+    background-color: black;
+    color: white;
+    font-size: 2em;
+    width: 5rem;
+}
+div{
+    height: 220px;
+    width: 220px;
+    background-color: darkblue;
+    border: 2px solid yellow;
+}
+#one{
+    position: absolute;
+    left: 60px;
+    display: inline-block;
+}
+#two{
+    position: relative;
+    left: 30px;
+}
+#three{
+    position: fixed;
+    top:0px;
+}
+p{
+    text-align: center;
+}
+#four {
+    position: fixed;
+}
+#five{
+    position: fixed;
+    bottom: 0%;
+    width:100vw;
+}
